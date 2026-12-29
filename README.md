@@ -5,6 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![100% Free & Local](https://img.shields.io/badge/Rendering-100%25%20Free%20%26%20Local-10b981.svg)](#engine-routing-free--local-first)
 [![Audio Spec](https://img.shields.io/badge/Audio--14%20LUFS%20%7C%20-1.0%20dBTP-6366f1.svg)](#phase-5-pre-export-visual--audio-qa)
+[![Author](https://img.shields.io/badge/Author-Mohamed%20Saad%20Taha-0f172a.svg)](https://github.com/mohamedsaadtaha-cmd)
+
+*Created & maintained by **[Mohamed Saad Taha](https://github.com/mohamedsaadtaha-cmd)** — Full-Stack Marketer, Video Creator & AI Video Pipeline Builder (CMO @ Mazad Global).*
 
 **Video Motion Studio** turns your AI agent into a senior motion-graphics director, technical animation architect, and visual-QA critic. Instead of jumping straight into brittle code or generic templates, it enforces a **mandatory 3-parameter Intake Gate (`Type` + `Duration` + `Content`)**, film-grade motion direction, deterministic frame-exact rendering (`window.seek(t)` / `useCurrentFrame()`), and a **Visual Motion Critic** flipbook inspection loop before every export.
 
@@ -149,6 +152,17 @@ Outputs `./qa/contact_sheet.png`, `./qa/hook_still.png`, `./qa/mid_still.png`, `
 
 ---
 
+## 👤 Author & Maintainer
+
+**Mohamed Saad Taha** — Full-Stack Marketer & Video Creator | CMO @ Mazad Global.
+Building automated growth engines, SEO systems, motion-graphics workflows, and AI-powered video pipelines (**Python, FFmpeg, Remotion, Kinocut, n8n**).
+
+- **GitHub:** [@mohamedsaadtaha-cmd](https://github.com/mohamedsaadtaha-cmd)
+- **Contact:** [mohamed.saadtaha@gmail.com](mailto:mohamed.saadtaha@gmail.com)
+- **Location:** Istanbul
+
+---
+
 ## 📄 License
 
-MIT License — see [LICENSE](./LICENSE).
+MIT License — Copyright © 2026 **Mohamed Saad Taha**. See [LICENSE](./LICENSE).

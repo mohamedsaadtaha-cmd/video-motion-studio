@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Video Motion Studio in your video production or AI agent workflow, please cite it as below."
+title: "Video Motion Studio"
+version: 1.0.0
+date-released: 2026-12-29
+url: "https://github.com/mohamedsaadtaha-cmd/video-motion-studio"
+repository-code: "https://github.com/mohamedsaadtaha-cmd/video-motion-studio"
+license: MIT
+authors:
+  - family-names: "Taha"
+    given-names: "Mohamed Saad"
+    affiliation: "Mazad Global"
+    email: "mohamed.saadtaha@gmail.com"
+abstract: >-
+  Unified motion-graphics, animation, video production, and visual-QA master skill
+  for AI coding agents (Google Antigravity, Claude Code, Cursor, Codex). Enforces a
+  mandatory Type + Duration + Content intake gate, film-grade motion direction,
+  100% free & local-first rendering (Kinocut, HyperFrames, Remotion, Manim, FFmpeg),
+  and pre-export flipbook and -14 LUFS loudness QA.
+keywords:
+  - video-production
+  - motion-graphics
+  - video-editing
+  - ai-video-pipelines
+  - programmatic-video
+  - ffmpeg
+  - remotion
+  - manim
+  - agent-skills
+  - google-antigravity
