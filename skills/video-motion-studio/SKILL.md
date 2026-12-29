@@ -110,8 +110,11 @@ Before declaring any video complete, run the **Visual Motion Critic** workflow i
 - [references/motion-direction.md](./references/motion-direction.md) — Director/medium casting, 8-step checklist, 4 archetypes, easing curves, and anti-patterns
 - [references/storyboard-and-pacing.md](./references/storyboard-and-pacing.md) — Duration-to-beat budgets (15s–3m+), shot list rules, and safe margins
 - [references/engine-routing.md](./references/engine-routing.md) — Free & local engine routing, Kinocut MCP mapping, and `window.seek(t)` contract
-- [references/voiceover-and-audio.md](./references/voiceover-and-audio.md) — Narration mode gate, free TTS hierarchy (`edge-tts`, Piper/Kokoro, macOS `say`), audio-drives-picture syncing, and sidechain ducking
+- [references/isometric-3d-and-2d-ik.md](./references/isometric-3d-and-2d-ik.md) — Isometric 2.5D math, Three.js + Playwright-Core WebGL capture, and 2-bone IK character acting with VO lip-sync
+- [references/voiceover-and-audio.md](./references/voiceover-and-audio.md) — Narration mode gate, complete regional accent directory, audio-drives-picture syncing, and sidechain ducking
 - [references/qa-and-export.md](./references/qa-and-export.md) — Flipbook contact sheet QA, audio mastering (`-14 LUFS`), and export presets
 - [templates/intake-prompt.md](./templates/intake-prompt.md) — Ready-to-use user intake form
 - [templates/shotlist-template.json](./templates/shotlist-template.json) — Structured timeline & beat schema
+- [scripts/generate_vo_edge.py](./scripts/generate_vo_edge.py) — Per-scene `edge-tts` VO generator with retries & regional fallback
+- [scripts/build_audio_mix.py](./scripts/build_audio_mix.py) — Mood-matched music bed, sidechain ducking, `-14 LUFS` mastering & 30fps lip-sync RMS envelope export
 - [scripts/qa_contact_sheet.sh](./scripts/qa_contact_sheet.sh) — Local FFmpeg contact-sheet & loudness audit script

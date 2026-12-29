@@ -3,7 +3,7 @@
 > **Unified motion-graphics, animation, video production, and visual-QA master skill for AI coding agents** (Google Antigravity, Claude Code, Cursor, Codex, and Gemini CLI).
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.1.1-f59e0b.svg)](https://github.com/mohamedsaadtaha-cmd/video-motion-studio/releases/tag/v1.1.1)
+[![Release](https://img.shields.io/badge/Release-v1.2.0-f59e0b.svg)](https://github.com/mohamedsaadtaha-cmd/video-motion-studio/releases/tag/v1.2.0)
 [![100% Free & Local](https://img.shields.io/badge/Rendering-100%25%20Free%20%26%20Local-10b981.svg)](#engine-routing-free--local-first)
 [![Audio Spec](https://img.shields.io/badge/Audio--14%20LUFS%20%7C%20-1.0%20dBTP-6366f1.svg)](#phase-5-pre-export-visual--audio-qa)
 [![Author](https://img.shields.io/badge/Author-Mohamed%20Saad%20Taha-0f172a.svg)](https://github.com/mohamedsaadtaha-cmd)
@@ -99,14 +99,16 @@ video-motion-studio/
         │   ├── intake-and-brief.md              # 4-parameter Intake Gate & Zero Fabrication rules
         │   ├── motion-direction.md              # Mediums, 4 archetypes, 8-step checklist, anti-patterns
         │   ├── storyboard-and-pacing.md         # Duration budgets (15s–3m+), safe zones, audio sync
-        │   ├── voiceover-and-audio.md           # TTS hierarchy, audio-drives-picture & sidechain ducking
+        │   ├── voiceover-and-audio.md           # TTS hierarchy, 16 Arabic & 14 English accents, ducking
         │   ├── engine-routing.md                # Local engine matrix, window.seek(t), Kinocut MCP map
+        │   ├── isometric-3d-and-2d-ik.md        # Isometric 2.5D, Three.js WebGL & 2-bone IK lip-sync
         │   └── qa-and-export.md                 # Flipbook QA checklist, -14 LUFS & export presets
         ├── templates/
         │   ├── intake-prompt.md                 # Copy-paste project intake brief
         │   └── shotlist-template.json           # Timed scene & audio-sync JSON schema
         └── scripts/
-            ├── generate_vo_edge.py              # Per-scene edge-tts VO generator & ffprobe timing lock
+            ├── generate_vo_edge.py              # Per-scene edge-tts VO generator & regional fallback
+            ├── build_audio_mix.py               # Music bed, sidechain ducking, -14 LUFS & lip-sync env
             └── qa_contact_sheet.sh              # Local FFmpeg flipbook & loudness QA script
 ```
 
