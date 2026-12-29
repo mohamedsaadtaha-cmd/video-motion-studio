@@ -1,0 +1,112 @@
+{
+  "project_title": "REPLACE_WITH_PROJECT_TITLE",
+  "type": "Product / Launch / Promo Reel",
+  "duration_sec": 30,
+  "fps": 30,
+  "aspect_ratio": "16:9",
+  "resolution": {
+    "width": 1920,
+    "height": 1080
+  },
+  "direction": {
+    "visual_medium": "Precision Instrument / Editorial",
+    "motion_archetype": "Premium / Luxury",
+    "signature_easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "engine": "HyperFrames (HTML/CSS/GSAP + window.seek)"
+  },
+  "brand_kit": {
+    "colors": {
+      "background": "#0B0F19",
+      "surface": "#141A29",
+      "text_primary": "#F8FAFC",
+      "text_muted": "#94A3B8",
+      "accent": "#38BDF8"
+    },
+    "fonts": {
+      "display": "Space Grotesk",
+      "body": "Inter",
+      "mono": "JetBrains Mono"
+    },
+    "assets": []
+  },
+  "audio_plan": {
+    "voiceover_path": null,
+    "music_path": null,
+    "target_lufs": -14.0,
+    "true_peak_max_dbtp": -1.0,
+    "bpm": null
+  },
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "title": "3-Second Hook",
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "shot_type": "title_card",
+      "camera_motion": "slow_push_in_2pct",
+      "on_screen_text": [
+        "[APPROVED HOOK HEADLINE]"
+      ],
+      "visual_elements": [
+        "High-contrast editorial headline",
+        "Subtle grid hairline reveal"
+      ],
+      "choreography": "Masked clip-path word reveal, 60ms stagger, ease-out, zero bounce",
+      "transition_out": "match_cut",
+      "audio_sync": "VO opening line + subtle low-end impact at 0.2s"
+    },
+    {
+      "scene_id": "S02",
+      "title": "Core Reveal",
+      "start_sec": 3.0,
+      "end_sec": 12.0,
+      "shot_type": "ui_focus",
+      "camera_motion": "pan_to_focal_area",
+      "on_screen_text": [
+        "[APPROVED FEATURE LABEL]"
+      ],
+      "visual_elements": [
+        "Verified product UI / visual asset",
+        "Callout annotation"
+      ],
+      "choreography": "Primary subject enters first (400ms), callout trails by 120ms",
+      "transition_out": "mask_wipe",
+      "audio_sync": "VO beat 2 synced to callout reveal at 5.5s"
+    },
+    {
+      "scene_id": "S03",
+      "title": "Proof & Metric",
+      "start_sec": 12.0,
+      "end_sec": 24.0,
+      "shot_type": "data_reveal",
+      "camera_motion": "locked_grid",
+      "on_screen_text": [
+        "[APPROVED STAT / FACT]"
+      ],
+      "visual_elements": [
+        "Animated chart or verified metric counter"
+      ],
+      "choreography": "Bars/lines draw with ease-out-expo, numbers lock cleanly on final verified value",
+      "transition_out": "hard_cut",
+      "audio_sync": "VO beat 3 + crisp tick SFX on metric settle"
+    },
+    {
+      "scene_id": "S04",
+      "title": "Resolve & CTA",
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "shot_type": "title_card",
+      "camera_motion": "subtle_settle",
+      "on_screen_text": [
+        "[APPROVED CTA & URL]"
+      ],
+      "visual_elements": [
+        "Verified brand logo",
+        "Clean CTA lockup"
+      ],
+      "choreography": "Logo settles at 24.5s, CTA appears at 25.2s, clean hold through 30.0s",
+      "transition_out": "hold_end",
+      "audio_sync": "Music resolves cleanly at 29.5s"
+    }
+  ]
+}
