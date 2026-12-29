@@ -3,7 +3,7 @@
 > **Unified motion-graphics, animation, video production, and visual-QA master skill for AI coding agents** (Google Antigravity, Claude Code, Cursor, Codex, and Gemini CLI).
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.1.0-f59e0b.svg)](https://github.com/mohamedsaadtaha-cmd/video-motion-studio/releases/tag/v1.1.0)
+[![Release](https://img.shields.io/badge/Release-v1.1.1-f59e0b.svg)](https://github.com/mohamedsaadtaha-cmd/video-motion-studio/releases/tag/v1.1.1)
 [![100% Free & Local](https://img.shields.io/badge/Rendering-100%25%20Free%20%26%20Local-10b981.svg)](#engine-routing-free--local-first)
 [![Audio Spec](https://img.shields.io/badge/Audio--14%20LUFS%20%7C%20-1.0%20dBTP-6366f1.svg)](#phase-5-pre-export-visual--audio-qa)
 [![Author](https://img.shields.io/badge/Author-Mohamed%20Saad%20Taha-0f172a.svg)](https://github.com/mohamedsaadtaha-cmd)

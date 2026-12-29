@@ -22,16 +22,56 @@ Always confirm one of these three modes before building the timeline:
 
 Never call paid cloud TTS APIs unless the user explicitly opts in. Use this free hierarchy:
 
-1. **`edge-tts` (Recommended Free Neural TTS — High Quality, Multilingual)**
+1. **`edge-tts` (Recommended Free Neural TTS — 309 Voices / 142 Locales)**
    - Install once: `python3 -m pip install --user edge-tts`
-   - Natural neural voices for Arabic, English, Turkish, and 100+ locales:
-     - **Arabic (Egypt — warm & authoritative):** `ar-EG-ShakirNeural` (male), `ar-EG-SalmaNeural` (female)
-     - **Arabic (Saudi / Gulf):** `ar-SA-HamedNeural` (male), `ar-SA-ZariyahNeural` (female)
-     - **Arabic (UAE / Levant):** `ar-AE-HamdanNeural`, `ar-JO-TaimNeural`, `ar-LB-RamiNeural`
-     - **English (US / UK):** `en-US-AndrewMultilingualNeural`, `en-US-GuyNeural`, `en-US-AriaNeural`, `en-GB-RyanNeural`
-     - **Turkish:** `tr-TR-AhmetNeural`, `tr-TR-EmelNeural`
-   - List all voices: `python3 -m edge_tts --list-voices`
-   - Note: Requires internet access to the free Edge Read-Aloud endpoint; if offline, fall back to Tier 2.
+   - Automatic regional fallback is built into [scripts/generate_vo_edge.py](../scripts/generate_vo_edge.py) — if a primary voice temporarily drops connection, the script switches to the next sibling voice and locks it across the entire video so speakers never change mid-reel.
+   - List all 309 voices: `python3 -m edge_tts --list-voices`
+
+   **Arabic — All 16 Regional Accents (32 Neural Voices):**
+
+   | Accent / Country | Locale | Male Voice | Female Voice |
+   | :--- | :--- | :--- | :--- |
+   | **UAE** | `ar-AE` | `ar-AE-HamdanNeural` | `ar-AE-FatimaNeural` |
+   | **Bahrain** | `ar-BH` | `ar-BH-AliNeural` | `ar-BH-LailaNeural` |
+   | **Algeria** | `ar-DZ` | `ar-DZ-IsmaelNeural` | `ar-DZ-AminaNeural` |
+   | **Egypt** | `ar-EG` | `ar-EG-ShakirNeural` | `ar-EG-SalmaNeural` |
+   | **Iraq** | `ar-IQ` | `ar-IQ-BasselNeural` | `ar-IQ-RanaNeural` |
+   | **Jordan** | `ar-JO` | `ar-JO-TaimNeural` | `ar-JO-SanaNeural` |
+   | **Kuwait** | `ar-KW` | `ar-KW-FahedNeural` | `ar-KW-NouraNeural` |
+   | **Lebanon** | `ar-LB` | `ar-LB-RamiNeural` | `ar-LB-LaylaNeural` |
+   | **Libya** | `ar-LY` | `ar-LY-OmarNeural` | `ar-LY-ImanNeural` |
+   | **Morocco** | `ar-MA` | `ar-MA-JamalNeural` | `ar-MA-MounaNeural` |
+   | **Oman** | `ar-OM` | `ar-OM-AbdullahNeural` | `ar-OM-AyshaNeural` |
+   | **Qatar** | `ar-QA` | `ar-QA-MoazNeural` | `ar-QA-AmalNeural` |
+   | **Saudi Arabia** | `ar-SA` | `ar-SA-HamedNeural` | `ar-SA-ZariyahNeural` |
+   | **Syria** | `ar-SY` | `ar-SY-LaithNeural` | `ar-SY-AmanyNeural` |
+   | **Tunisia** | `ar-TN` | `ar-TN-HediNeural` | `ar-TN-ReemNeural` |
+   | **Yemen** | `ar-YE` | `ar-YE-SalehNeural` | `ar-YE-MaryamNeural` |
+
+   **English — All 14 Regional Accents (44 Neural Voices):**
+
+   | Accent / Region | Locale | Recommended Voices (M / F) |
+   | :--- | :--- | :--- |
+   | **United States** | `en-US` | `en-US-AndrewMultilingualNeural`, `en-US-GuyNeural`, `en-US-BrianMultilingualNeural` / `en-US-AvaMultilingualNeural`, `en-US-AriaNeural`, `en-US-JennyNeural` |
+   | **United Kingdom** | `en-GB` | `en-GB-OliverNeural` / `en-GB-HollieNeural` |
+   | **Australia** | `en-AU` | `en-AU-WilliamMultilingualNeural` / `en-AU-NatashaNeural` |
+   | **Canada** | `en-CA` | `en-CA-LiamNeural` / `en-CA-ClaraNeural` |
+   | **Ireland** | `en-IE` | `en-IE-ConnorNeural` / `en-IE-EmilyNeural` |
+   | **India** | `en-IN` | `en-IN-PrabhatNeural` / `en-IN-NeerjaExpressiveNeural`, `en-IN-NeerjaNeural` |
+   | **New Zealand** | `en-NZ` | `en-NZ-MitchellNeural` / `en-NZ-MollyNeural` |
+   | **South Africa** | `en-ZA` | `en-ZA-LukeNeural` / `en-ZA-LeahNeural` |
+   | **Singapore** | `en-SG` | `en-SG-WayneNeural` / `en-SG-LunaNeural` |
+   | **Hong Kong** | `en-HK` | `en-HK-SamNeural` / `en-HK-YanNeural` |
+   | **Philippines** | `en-PH` | `en-PH-JamesNeural` / `en-PH-RosaNeural` |
+   | **Kenya** | `en-KE` | `en-KE-ChilembaNeural` / `en-KE-AsiliaNeural` |
+   | **Nigeria** | `en-NG` | `en-NG-AbeoNeural` / `en-NG-EzinneNeural` |
+   | **Tanzania** | `en-TZ` | `en-TZ-ElimuNeural` / `en-TZ-ImaniNeural` |
+
+   **Turkish & Korean:**
+   - **Turkish (`tr-TR`):** `tr-TR-AhmetNeural` (male), `tr-TR-EmelNeural` (female)
+   - **Korean (`ko-KR`):** `ko-KR-HyunsuMultilingualNeural` (male), `ko-KR-InJoonNeural` (male), `ko-KR-SunHiNeural` (female)
+
+   - Note: Requires internet access to the free Edge Read-Aloud endpoint; if offline, fall back to Tier 2 or Tier 3.
 
 2. **Offline Neural TTS (Piper / Kokoro)**
    - Best when running 100% air-gapped with high quality once local voice weights are downloaded.
