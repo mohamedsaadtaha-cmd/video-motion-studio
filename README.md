@@ -152,6 +152,15 @@ Outputs `./qa/contact_sheet.png`, `./qa/hook_still.png`, `./qa/mid_still.png`, `
 
 ---
 
+## 🧩 More Open-Source AI Agent Skills by Mohamed Saad Taha
+
+| Repository | Focus |
+| :--- | :--- |
+| **[`video-motion-studio`](https://github.com/mohamedsaadtaha-cmd/video-motion-studio)** *(this repo)* | Unified motion-graphics, animation, video production & `-14 LUFS` visual-QA master skill (FFmpeg, Remotion, Kinocut, Manim) |
+| **[`cmo-local-assistant`](https://github.com/mohamedsaadtaha-cmd/cmo-local-assistant)** | Regional CMO, MENA & Turkey dialect localization across 19 markets, platform intelligence, audits & RTL Excel/CSV/ICS content calendars |
+
+---
+
 ## 👤 Author & Maintainer
 
 **Mohamed Saad Taha** — Full-Stack Marketer & Video Creator | CMO @ Mazad Global.
