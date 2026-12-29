@@ -27,3 +27,9 @@ Fill out the three core parameters below (or reply with **"use fast defaults"** 
 - **Motion Personality & Style Notes:**
   - `Playful` | `Premium / Luxury` | `Corporate / Professional` | `Energetic / Dynamic`
   - **Visual Medium / References:** _(e.g., editorial ink & paper, precision HUD, Apple-style macro, Vox documentary)_
+
+## 4. Narration & Audio Mode
+- [ ] **A. Music + SFX Only** _(no spoken voiceover)_
+- [ ] **B. User-Supplied Voiceover** _(paste local `.wav` / `.mp3` / `.m4a` path)_
+- [ ] **C. Generated TTS Voiceover** _(free `edge-tts` neural voice / offline Piper or Kokoro / macOS `say`)_
+  - **Language & Voice:** _(e.g., Arabic `ar-EG-ShakirNeural` male, English `en-US-AndrewMultilingualNeural`, Turkish `tr-TR-AhmetNeural`)_

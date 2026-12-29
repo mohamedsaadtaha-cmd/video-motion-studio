@@ -16,6 +16,7 @@ Shotstack) unless the user explicitly asks for them.
 | **Short-Form Social (`9:16` / `4:5`)** | **Kinocut** (`shorts_*`, `video_subtitles_styled`, `video_punch_zoom_plan`) + **Remotion/HyperFrames** | FFmpeg | Fast vertical framing, styled kinetic captions, safe-zone templates |
 | **3D / WebGL / Cinematic Showcase** | **Three.js / WebGL inside HyperFrames** | Blender CLI (if installed), Kinocut color grade | Deterministic camera/shader stepping via `window.seek(t)` |
 | **UI Micro-Interactions / Lottie** | **HTML/CSS/GSAP/SVG** or **Lottie JSON** | `@remotion/lottie` for video baking | Framework-agnostic motion tokens, lightweight vector export |
+| **Narration / Voiceover (TTS)** | **`edge-tts`** (free neural) / **Piper / Kokoro** (offline) / **macOS `say`** | Kinocut (`hyperframes_tts`, `sound_voice_batch`, `video_duck_audio`) | Per-scene VO synthesis + `ffprobe` timing lock + sidechain ducking (see `voiceover-and-audio.md`) |
 | **Editing, Assembly, Audio & Finishing** | **Kinocut MCP** + **FFmpeg** | `ffprobe`, `loudnorm` | Local trimming, compositing, loudness mastering, final encoding |
 
 ---

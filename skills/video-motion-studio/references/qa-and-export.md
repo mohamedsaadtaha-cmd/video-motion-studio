@@ -47,6 +47,7 @@ Verify in `media_audit.txt` (or `sound_qa_loudness`):
 | **Frame Rate** | Constant (`CFR`) `30` or `60 fps` | Enforce `-r 30` or `-r 60` and `-vsync cfr` |
 | **Audio Loudness** | `-14.0 LUFS` (± `1.0 LU`) for YouTube/Social/Web | Run Kinocut `video_normalize_audio` / `sound_master_render` or FFmpeg `loudnorm=I=-14:TP=-1.0:LRA=11` |
 | **True Peak** | `≤ -1.0 dBTP` (zero clipping) | Apply limiter / `loudnorm` `TP=-1.0` |
+| **VO Sync & Headroom** | Zero clipped syllables; music `-18` to `-22 dB` under speech | Re-time scene tail or tighten `sidechaincompress` ducking |
 | **Audio Codec** | AAC `48 kHz`, Stereo, `192–320 kbps` | `-c:a aac -ar 48000 -b:a 256k` |
 | **Alpha Overlay (if requested)** | ProRes 4444 (`.mov`) or VP9 (`yuva420p` `.webm`) | `-c:v prores_ks -profile:v 4444 -pix_fmt yuva444p10le` |
 

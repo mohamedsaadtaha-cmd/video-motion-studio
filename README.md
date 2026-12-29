@@ -3,6 +3,7 @@
 > **Unified motion-graphics, animation, video production, and visual-QA master skill for AI coding agents** (Google Antigravity, Claude Code, Cursor, Codex, and Gemini CLI).
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.1.0-f59e0b.svg)](https://github.com/mohamedsaadtaha-cmd/video-motion-studio/releases/tag/v1.1.0)
 [![100% Free & Local](https://img.shields.io/badge/Rendering-100%25%20Free%20%26%20Local-10b981.svg)](#engine-routing-free--local-first)
 [![Audio Spec](https://img.shields.io/badge/Audio--14%20LUFS%20%7C%20-1.0%20dBTP-6366f1.svg)](#phase-5-pre-export-visual--audio-qa)
 [![Author](https://img.shields.io/badge/Author-Mohamed%20Saad%20Taha-0f172a.svg)](https://github.com/mohamedsaadtaha-cmd)
@@ -32,19 +33,21 @@ This repository synthesizes the strongest architectural ideas from six open-sour
 
 ```mermaid
 flowchart LR
-    P1["1. Intake Gate<br/>Type + Duration + Content"] --> P2["2. Motion Direction<br/>Medium + Archetype + 8-Step Check"]
-    P2 --> P3["3. Storyboard<br/>Beat Budget + Safe Zones + Sync"]
-    P3 --> P4["4. Local Render<br/>HyperFrames / Remotion / Manim / Kinocut"]
+    P1["1. Intake Gate<br/>Type + Duration + Content + Narration"] --> P2["2. Motion Direction<br/>Medium + Archetype + 8-Step Check"]
+    P2 --> P3["3. Storyboard<br/>Beat Budget + Safe Zones + VO Sync"]
+    P3 --> P4A["4A. Voiceover & Ducking<br/>edge-tts / Piper / say + ffprobe"]
+    P4A --> P4["4B. Local Render<br/>HyperFrames / Remotion / Manim / Kinocut"]
     P4 --> P5["5. Visual & Audio QA<br/>4x3 Flipbook + -14 LUFS Audit"]
     P5 -- "Issues Found" --> P4
     P5 -- "Verified Pass" --> OUT["Final Master Export"]
 ```
 
-### Phase 1: Mandatory Intake Gate (`Type`, `Duration`, `Content`)
+### Phase 1: Mandatory Intake Gate (`Type`, `Duration`, `Content`, `Narration`)
 Before writing a single line of animation code, the agent confirms:
 1. **Type:** Kinetic Typography / Lower-Thirds, Data-Viz / Infographic / Manim, Narrated Explainer / Vox-Style, Product / Launch Reel, Short-Form Social (`9:16` / `4:5` / `16:9`), or 3D / WebGL Showcase.
 2. **Duration & Canvas:** Exact target runtime (`15s`, `30s`, `60s`, `90s`, `3m`), aspect ratio, and frame rate (`30` or `60 fps`).
 3. **Content & Brand Kit:** Exact script/VO, verified facts/numbers/dates, brand colors, fonts, and verified local asset paths. **Zero Fabrication Rule:** the agent never invents unapproved statistics, quotes, or logos.
+4. **Narration Mode:** `Music + SFX Only` | `User-Supplied VO` | `Generated TTS VO` (free `edge-tts` neural voices, offline Piper/Kokoro, or macOS `say`).
 
 ### Phase 2: Concept & Motion Direction
 - **Cast a Medium:** Editorial Ink & Paper, Precision Instrument / HUD, Optical 3D / Macro Studio, 2.5D Documentary Collage, Swiss Poster, or Expressive 2D Character.
@@ -58,7 +61,13 @@ Before writing a single line of animation code, the agent confirms:
 ### Phase 3: Storyboard & Timeline Architecture
 Automatically budgets target duration into timed scenes (`templates/shotlist-template.json`), word-count limits (`~150 WPM`), reading hold guardrails, and platform safe margins (including `9:16` Reels/TikTok/Shorts UI dead zones).
 
-### Phase 4: Engine Routing (100% Free & Local First)
+### Phase 4A: Narration, Voiceover & Sidechain Ducking
+When narration is enabled, the skill enforces **Audio-Drives-Picture**:
+- Per-scene voiceover synthesis via bundled [generate_vo_edge.py](./skills/video-motion-studio/scripts/generate_vo_edge.py) (free neural `edge-tts` with retries, supporting Arabic, English, Turkish, and 100+ locales — plus offline Piper/Kokoro and macOS `say` fallbacks).
+- Exact `ffprobe` duration measurement locks every scene boundary so zero spoken words are truncated.
+- Smooth FFmpeg `sidechaincompress` ducking keeps background music `-18` to `-22 dB` under voiceover before mastering to `-14.0 LUFS`.
+
+### Phase 4B: Engine Routing (100% Free & Local First)
 | Video Type | Primary Local Engine | Contract / Stack |
 | :--- | :--- | :--- |
 | **Product / Launch / Promo Reel** | **HyperFrames** or **Remotion** | Deterministic `window.seek(t)` HTML/CSS/GSAP or React |
@@ -87,15 +96,17 @@ video-motion-studio/
     └── video-motion-studio/
         ├── SKILL.md                             # Main agent skill entrypoint
         ├── references/
-        │   ├── intake-and-brief.md              # 3-parameter Intake Gate & Zero Fabrication rules
+        │   ├── intake-and-brief.md              # 4-parameter Intake Gate & Zero Fabrication rules
         │   ├── motion-direction.md              # Mediums, 4 archetypes, 8-step checklist, anti-patterns
         │   ├── storyboard-and-pacing.md         # Duration budgets (15s–3m+), safe zones, audio sync
+        │   ├── voiceover-and-audio.md           # TTS hierarchy, audio-drives-picture & sidechain ducking
         │   ├── engine-routing.md                # Local engine matrix, window.seek(t), Kinocut MCP map
         │   └── qa-and-export.md                 # Flipbook QA checklist, -14 LUFS & export presets
         ├── templates/
         │   ├── intake-prompt.md                 # Copy-paste project intake brief
         │   └── shotlist-template.json           # Timed scene & audio-sync JSON schema
         └── scripts/
+            ├── generate_vo_edge.py              # Per-scene edge-tts VO generator & ffprobe timing lock
             └── qa_contact_sheet.sh              # Local FFmpeg flipbook & loudness QA script
 ```
 
@@ -149,15 +160,6 @@ bash skills/video-motion-studio/scripts/qa_contact_sheet.sh ./out/final.mp4 ./qa
 ```
 
 Outputs `./qa/contact_sheet.png`, `./qa/hook_still.png`, `./qa/mid_still.png`, `./qa/end_still.png`, and `./qa/media_audit.txt`.
-
----
-
-## 🧩 More Open-Source AI Agent Skills by Mohamed Saad Taha
-
-| Repository | Focus |
-| :--- | :--- |
-| **[`video-motion-studio`](https://github.com/mohamedsaadtaha-cmd/video-motion-studio)** *(this repo)* | Unified motion-graphics, animation, video production & `-14 LUFS` visual-QA master skill (FFmpeg, Remotion, Kinocut, Manim) |
-| **[`cmo-local-assistant`](https://github.com/mohamedsaadtaha-cmd/cmo-local-assistant)** | Regional CMO, MENA & Turkey dialect localization across 19 markets, platform intelligence, audits & RTL Excel/CSV/ICS content calendars |
 
 ---
 

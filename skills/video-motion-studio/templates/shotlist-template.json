@@ -30,8 +30,12 @@
     "assets": []
   },
   "audio_plan": {
+    "narration_mode": "generated_tts | user_supplied | music_only",
+    "tts_engine": "edge-tts | piper | macos_say | null",
+    "tts_voice": "en-US-AndrewMultilingualNeural",
     "voiceover_path": null,
     "music_path": null,
+    "ducking_db": -20,
     "target_lufs": -14.0,
     "true_peak_max_dbtp": -1.0,
     "bpm": null

@@ -20,12 +20,16 @@ Confirm:
 - **Aspect Ratio:** `16:9` (1920×1080), `9:16` (1080×1920), `4:5` (1080×1350), or `1:1` (1080×1080).
 - **Frame Rate (`fps`):** `30 fps` (standard editorial/explainer/social) or `60 fps` (crisp UI/product/kinetic motion).
 
-### 3. Content & Brand Kit
+### 3. Content, Brand Kit & Narration Mode
 Collect:
 - **Exact Script / Voiceover / On-Screen Copy:** Word-for-word narration or bullet points to appear on screen.
 - **Approved Facts / Numbers / Dates:** Verified figures, metrics, labels, and citations.
 - **Brand Kit & Assets:** Brand colors (hex), font families, logo paths, screenshots, footage, or audio files.
 - **Style / Reference Notes:** Desired mood, motion personality (`Playful`, `Premium`, `Corporate`, `Energetic`), or reference links.
+- **Narration / Audio Mode:** Confirm one explicitly before rendering:
+  - **Music + SFX Only** (no voiceover)
+  - **User-Supplied VO** (provide path to recorded audio file)
+  - **Generated TTS VO** (free `edge-tts` neural voice, offline Piper/Kokoro, or macOS `say` — specify language & voice gender/accent)
 
 ---
 

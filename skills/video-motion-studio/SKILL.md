@@ -29,13 +29,18 @@ Local First** (Kinocut MCP, HyperFrames, Remotion/Revideo, FFmpeg, Manim, WebGL/
 Execute these five phases in order. **Never jump straight to rendering or writing animation code before
 Phase 1 (Intake Gate) passes.**
 
-### Phase 1: Mandatory Intake Gate (`Type`, `Duration`, `Content`)
+### Phase 1: Mandatory Intake Gate (`Type`, `Duration`, `Content`, `Narration`)
 
-Before committing to a storyboard or render plan, verify that all three core parameters are specified:
+Before committing to a storyboard or render plan, verify that all three core parameters **plus the
+narration mode** are specified:
 
 1. **Type:** Kinetic Typography / Title & Lower-Thirds, Data-Viz / Animated Infographic, Narrated Explainer / Vox-Style Documentary, Product / Launch / Promo Reel, Short-Form Social (`9:16` / `4:5` / `16:9`), or 3D / WebGL / Cinematic Showcase.
 2. **Duration:** Exact target runtime (e.g., `15s`, `30s`, `60s`, `90s`, `3m`), plus target aspect ratio and `fps` (`30` or `60`).
 3. **Content:** Exact script or voiceover text, approved facts/numbers/dates, brand kit (colors, fonts, logos/media paths), and style/reference notes.
+4. **Narration / Audio Mode:** Confirm one of:
+   - **A. Music + SFX Only** (no spoken voiceover)
+   - **B. User-Supplied VO** (local `.wav`/`.mp3`/`.m4a` path)
+   - **C. Generated TTS VO** (free `edge-tts` neural voices, offline Piper/Kokoro, or macOS `say` — confirm language & voice)
 
 - **If any parameter is missing or ambiguous:** Pause and present concise, structured intake choices using [references/intake-and-brief.md](./references/intake-and-brief.md) and [templates/intake-prompt.md](./templates/intake-prompt.md). Offer a **Fast Default** option if the user wants to move immediately, or accept explicit overrides.
 - **Zero Fabrication Rule:** Never invent unapproved facts, statistics, quotes, dates, URLs, or brand logos from memory. Mark missing copy or assets as `[PLACEHOLDER: ...]` or request them during intake.
@@ -64,9 +69,10 @@ Read [references/storyboard-and-pacing.md](./references/storyboard-and-pacing.md
 
 ---
 
-### Phase 4: Engine Routing & Modular Execution
+### Phase 4: Engine Routing, Voiceover & Modular Execution
 
-Read [references/engine-routing.md](./references/engine-routing.md) to select the optimal **free & local** rendering engine for the requested **Type**:
+1. **Phase 4A — Narration & Audio-Drives-Picture (When VO is enabled):** Read [references/voiceover-and-audio.md](./references/voiceover-and-audio.md). Synthesize or ingest per-scene voiceover clips first (`edge-tts`, Piper/Kokoro, macOS `say`, or user-supplied audio), measure exact durations with `ffprobe`, lock scene boundaries with breathing room, and mix music at `-18` to `-22 dB` with smooth sidechain ducking under speech.
+2. **Phase 4B — Rendering Engine Routing:** Read [references/engine-routing.md](./references/engine-routing.md) to select the optimal **free & local** rendering engine for the requested **Type**:
 
 | Primary Type | Recommended Local Engine | Key Contract / Tools |
 | :--- | :--- | :--- |
@@ -104,6 +110,7 @@ Before declaring any video complete, run the **Visual Motion Critic** workflow i
 - [references/motion-direction.md](./references/motion-direction.md) — Director/medium casting, 8-step checklist, 4 archetypes, easing curves, and anti-patterns
 - [references/storyboard-and-pacing.md](./references/storyboard-and-pacing.md) — Duration-to-beat budgets (15s–3m+), shot list rules, and safe margins
 - [references/engine-routing.md](./references/engine-routing.md) — Free & local engine routing, Kinocut MCP mapping, and `window.seek(t)` contract
+- [references/voiceover-and-audio.md](./references/voiceover-and-audio.md) — Narration mode gate, free TTS hierarchy (`edge-tts`, Piper/Kokoro, macOS `say`), audio-drives-picture syncing, and sidechain ducking
 - [references/qa-and-export.md](./references/qa-and-export.md) — Flipbook contact sheet QA, audio mastering (`-14 LUFS`), and export presets
 - [templates/intake-prompt.md](./templates/intake-prompt.md) — Ready-to-use user intake form
 - [templates/shotlist-template.json](./templates/shotlist-template.json) — Structured timeline & beat schema
